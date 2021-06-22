@@ -45,7 +45,19 @@ Pour voir les différents comptes que vous avez :
 
 > geth --allow-insecure-unlock --networkid 4224 --mine --miner.threads 1 --datadir "~/ethereum-tutorial/private" --nodiscover --rpc --rpcport "8545" --port "30303" --rpccorsdomain "*" --nat "any" --rpcapi eth,web3,personal,net --unlock 0 --password ~/ethereum-tutorial/private/password.sec --ipcpath « ~/Library/Ethereum/geth.ipc »
 
+Maintenant, vous devez rendre executable ce fichier pour cela utiliser cette commande :
 
+> chmod +x startnode.sh
+
+9. Créer le fichier password.sec ou vous aller écrire le mot de passe de votre premier compte créer
+
+10. Maintenant exécuter le script avec la commande suivant :
+
+> ./startnode.sh
+
+après avoir lancer cette commande, votre chaine va créer les différent DAG qui est une structure mathématiques.Après avoir créer tout les DAGs, il va commencer à miner et vous verrez apparaitre ceci :
+
+   
 
 
 
